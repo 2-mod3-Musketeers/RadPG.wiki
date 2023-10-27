@@ -1,28 +1,32 @@
+# Combat
+
+## Attacking
+
+## Enemies
+
+## Health
+
+
 # Classes
+
+## Rogue
 
 ## Swordsman
 
 ## Tank
 
-## Rogue
-
-# Combat
-
-## Enemies
-
-## Attacking
-
-## Health
 
 # Inventory
 
 ## Items
 
-### Picking Up Items
+### Dropping Items
 
 ### Equipping Items
 
-### Dropping Items
+### Picking Up Items
+
+
 
 
 
