@@ -8,6 +8,9 @@
 
 
 # Archetypes
+Archetypes in the game allow for variability of play in not only the player, but in enemies and NPCs too. For a deeper dive into how the archetypes work, visit the [Entity Classes](https://github.com/2-mod3-Musketeers/RadPG/wiki/Entity-Classes) page.
+
+## Player Archetypes
 From the archetypes in the game, these are those that are available to the player:
 - ### Tank
   - This archetype is all about taking damage. Players with this archetype will have increased defense and health allowing them to take hit after hit. However, their damage and speed will be lower as it takes them a while to move around with all that armor on. The stats of the Tank archetype are as follows:
@@ -30,6 +33,16 @@ From the archetypes in the game, these are those that are available to the playe
     - baseDamage = 8
     - baseSpeed = 2
     - archetypeDamage = 8
+
+## Enemy Archetypes
+Along with these archetypes, more exist that are used for enemies and NPCs. These archetypes are not available to the player:
+- ### Minion
+  - Basic enemy that the player will encounter.
+    - baseMaxHealth = 20
+    - baseDefense = 0
+    - baseDamage = 5
+    - baseSpeed = 2
+    - archetypeDamage = 0
 
 # Inventory
 
