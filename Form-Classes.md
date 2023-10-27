@@ -236,5 +236,17 @@ Output: None
 The ExitButton_Click function will close the level's window, ending the game.
 
 
-## Program
+# Program
+
+The Program class contains starts the execution of all code within the codebase.
+
+
+### Main
+
+Input: String[]
+
+Output: None
+
+The Main function creates the FrmLevel that will be used until the program is ended.
+
 
