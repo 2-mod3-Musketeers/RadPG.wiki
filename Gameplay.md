@@ -8,7 +8,7 @@
 
 
 # Archetypes
-Archetypes in the game allow for variability of play in not only the player, but in enemies and NPCs too. For a deeper dive into how the archetypes work, visit the [Entity Classes](https://github.com/2-mod3-Musketeers/RadPG/wiki/Entity-Classes) page.
+Archetypes in the game allow for variability of play in not only the player, but in enemies and NPCs too. For a deeper dive into how the archetypes work, visit the [Archetype](https://github.com/2-mod3-Musketeers/RadPG/wiki/Entity-Classes#archetype) page. For information on how the individual stats affect combat, visit the [combat](https://github.com/2-mod3-Musketeers/RadPG/wiki/Gameplay#combat) page.
 
 ## Player Archetypes
 From the archetypes in the game, these are those that are available to the player:
