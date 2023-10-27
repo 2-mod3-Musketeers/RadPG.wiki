@@ -9,7 +9,7 @@ Archetypes are implemented using an interface named `Archetype`. This interface 
 - `int archetypeDamage`: This field defines the extra variable damage that the archetype inflicts when attacking. This extra damage is explained further in the [combat](https://github.com/2-mod3-Musketeers/RadPG/wiki/Gameplay#combat) page.
 - `PictureBox image`: This field defines the image that will be used to represent the character that has this archetype.
 
-For a listing and explanation of the Player and Enemy archetypes, visit the [gameplay](https://github.com/2-mod3-Musketeers/RadPG/wiki/Gameplay) page.
+For a listing and explanation of the Player and Enemy archetypes, visit the [archetypes](https://github.com/2-mod3-Musketeers/RadPG/wiki/Gameplay#archetypes) page in the gameplay section.
 
 ## Character
 
