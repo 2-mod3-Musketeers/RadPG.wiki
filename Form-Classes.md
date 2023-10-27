@@ -1,11 +1,9 @@
-# Form Classes
-
 The form classes handle the creation of the forms and all their controls.  This includes the creation of various entity objects that will be paired with a control to track their states.
 
-## FrmBattle
+# FrmBattle
 
 
-## FrmLevel
+# FrmLevel
 
 Input: None
 
@@ -239,26 +237,4 @@ The ExitButton_Click function will close the level's window, ending the game.
 
 
 ## Program
-
-# Entity Classes
-
-## Archetype
-
-## Character
-
-## Collider
-
-## Enemy
-
-## Entity
-
-## Game
-
-## Inventory
-
-## Item
-
-## NPC
-
-## Player
 
