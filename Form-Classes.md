@@ -2,6 +2,79 @@ The form classes handle the creation of the forms and all their controls.  This 
 
 # FrmBattle
 
+The FrmBattle class creates the battle window.  The battle instance is determined by which enemy the player collides with to start the battle.  Additionally, the class handles the adjustment of player and enemy health throughout the battle which is updated on its health bars.  
+
+### Setup
+
+Input: None
+
+Output: None
+
+The Setup function sets the correct background color for the enemy, links the attack events to the correct damage functions, and initializes the player and enemy health bars.
+
+
+### SetupForBossBattle
+
+Input: None
+
+Output: None
+
+The SetupForBossBattle function is a specific version of the setup that only applies when bossKoolaidMan collides with the player to initiate the battle.  It will overlay the window with the picBossBattle PictureBox and play the final_battle sound effect before the battle continues as normal.
+
+
+### GetInstance
+
+Input: FrmLevel, Enemy
+
+Output: FrmBattle
+
+The GetInstance function will create the FrmBattle window based on the enemy the player collided with to begin the battle.  It will the return this FrmBattle object. 
+
+
+### UpdateHealthBars
+
+Input: None
+
+Output: None
+
+The UpdateHealthBars function will modify the health bars to show current player and enemy health.
+
+
+### btnAttack_Click
+
+Input: object, EventArgs
+
+Output: None
+
+The btnAttack_Click function is triggered when the user clicks the attack button.  It allows the player to do damage to the enemy and vice versa.  
+
+
+### EnemyDamage
+
+Input: int
+
+Output: None
+
+The event function that causes the Enemy to take damage when the button is clicked.
+
+
+### PlayerDamage
+
+Input: int
+
+Output: None
+
+The event function that causes the Player to take damage when the button is clicked.
+
+
+### tmrFinalBattle_Tick
+
+Input: object, EventArgs
+
+Output: None
+
+The event function that increments the battle timer with each tick of tmrFinalBattle.
+
 
 # FrmLevel
 
