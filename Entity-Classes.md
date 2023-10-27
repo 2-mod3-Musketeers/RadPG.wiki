@@ -11,6 +11,10 @@ Archetypes are implemented using an interface named `Archetype`. This interface 
 
 For a listing and explanation of the Player and Enemy archetypes, visit the [archetypes](https://github.com/2-mod3-Musketeers/RadPG/wiki/Gameplay#archetypes) page in the gameplay section.
 
+Each archetype is then created as a class that implements the `Archetype` interface. Upon instantiating the class, the proper stats are set for the fields and can be accessed. Each of these classes have the type `Archetype` which allows us to generalize without having to rely on switch cases.
+
+These archetypes will be used for the player, enemies, and future NPCs to allow for cohesive and decoupled gameplay.
+
 ## Character
 
 ## Collider
