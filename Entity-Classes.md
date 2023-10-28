@@ -49,15 +49,10 @@ These archetypes will be used for the player, enemies, and future NPCs to allow 
  - #### `void RestoreHealth()`
     - Restores a Character's Health to maximum.
 
-## Collider
 
 ## Enemy
 
 ## Entity
-
-## Game
-
-## Inventory
 
 ## Item
 
