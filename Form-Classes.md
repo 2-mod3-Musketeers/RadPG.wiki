@@ -9,7 +9,7 @@ The FrmBattle class creates the battle window.  The battle instance is determine
 
 ## Methods
 
-* `void Setup()`
+* ### `void Setup()`
 
 Input: None
 
@@ -18,7 +18,7 @@ Output: None
 The Setup function sets the correct background color for the enemy, links the attack events to the correct damage functions, and initializes the player and enemy health bars.
 
 
-### SetupForBossBattle
+* ### void SetupForBossBattle()
 
 Input: None
 
@@ -27,7 +27,7 @@ Output: None
 The SetupForBossBattle function is a specific version of the setup that only applies when bossKoolaidMan collides with the player to initiate the battle.  It will overlay the window with the picBossBattle PictureBox and play the final_battle sound effect before the battle continues as normal.
 
 
-### GetInstance
+* ### FrmBattle GetInstance(FrmLevel level, Enemy enemy)
 
 Input: FrmLevel, Enemy
 
