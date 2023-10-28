@@ -25,19 +25,29 @@ These archetypes will be used for the player, enemies, and future NPCs to allow 
 ### Fields
  - #### `Action<int> AttackEvent`
  - #### `Inventory Inventory`
+    - Defines an Inventory with a weapon, armor, utility item, and backpack.
  - #### `String Name`
+    - Defines the Character's name.
  - #### `PlayerArchetype archetype`
+    - Defines the Character's archetype.
  - #### `int defense`
+    - Defines the character's resistance to attacks.
  - #### `int damage`
+    - Defines the character's damage.
  - #### `int speed`
+    - Defines the character's speed in combat
  - #### `int Health`
+    - Defines the character's current health
  - #### `int MaxHealth`
+    - Defines the charcter's maximum health. Defined by Archetype.
 
 ### Methods
- - #### `void setArchetype(PlayerArchetype newArchetype)`
  - #### `void OnAttack(int amount)`
+    - Run when an attack is made, takes a modifier to the amount added to health. -1 removes 1 * strength from opponent's health;
  - #### `void AlterHealth(int amount)`
+    - Add to or Subtract from a Character's Health
  - #### `void RestoreHealth()`
+    - Restores a Character's Health to maximum.
 
 ## Collider
 
