@@ -274,16 +274,5 @@ Output: None
 The tmrUpdateInGameTime_Tick function will adjust the in game time label whenever the game's Timer triggers the event.
 
 
-# Program
 
-The Program class contains starts the execution of all code within the codebase.
-
-
-### Main
-
-Input: String[]
-
-Output: None
-
-The Main function creates the FrmLevel that will be used until the program is ended.
 
