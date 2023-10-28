@@ -2,9 +2,14 @@ The form classes handle the creation of the forms and all their controls.  This 
 
 # FrmBattle
 
-The FrmBattle class creates the battle window.  The battle instance is determined by which enemy the player collides with to start the battle.  Additionally, the class handles the adjustment of player and enemy health throughout the battle which is updated on its health bars.  
+The FrmBattle class creates the battle window.  The battle instance is determined by which enemy the player collides with to start the battle.  Additionally, the class handles the adjustment of player and enemy health throughout the battle which is updated on its health bars.
 
-### Setup
+## Fields
+
+
+## Methods
+
+### void Setup
 
 Input: None
 
