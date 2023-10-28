@@ -9,7 +9,7 @@ The FrmBattle class creates the battle window.  The battle instance is determine
 
 ## Methods
 
-### void Setup
+* `void Setup()`
 
 Input: None
 
