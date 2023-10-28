@@ -39,13 +39,8 @@
   - `Program()`
   - The Program class contains starts the execution of all code within the codebase.
 
-### Main
-
-Input: String[]
-
-Output: None
-
-The Main function creates the FrmLevel that will be used until the program is ended.
+- ### `void Main(String[] args)`
+  - The Main function creates the FrmLevel that will be used until the program is ended.
 
 
 
