@@ -2,12 +2,13 @@
 
 ## Collider
 
+## Position
+
+## Inventory
+
 ## Terrain
 
 ## Tile
 
 ## Wall
 
-## Position
-
-## Inventory
