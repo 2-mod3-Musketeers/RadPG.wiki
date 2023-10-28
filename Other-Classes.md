@@ -1,8 +1,12 @@
 ## Game
 
+## Collider
+
 ## Terrain
 
-## Collider
+## Tile
+
+## Wall
 
 ## Position
 
