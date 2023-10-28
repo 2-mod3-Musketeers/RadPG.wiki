@@ -9,44 +9,36 @@ The FrmBattle class creates the battle window.  The battle instance is determine
 
 ## Methods
 
-* ### `void Setup()`
-
-The Setup function sets the correct background color for the enemy, links the attack events to the correct damage functions, and initializes the player and enemy health bars.
-
-
-* ### `void SetupForBossBattle()`
-
-The SetupForBossBattle function is a specific version of the setup that only applies when bossKoolaidMan collides with the player to initiate the battle.  It will overlay the window with the picBossBattle PictureBox and play the final_battle sound effect before the battle continues as normal.
+- ### `void Setup()`
+  - The Setup function sets the correct background color for the enemy, links the attack events to the correct damage functions, and initializes the player and enemy health bars.
 
 
-* ### `FrmBattle GetInstance(FrmLevel level, Enemy enemy)`
-
-The GetInstance function will create the FrmBattle window based on the enemy the player collided with to begin the battle.  It will the return this FrmBattle object. 
-
-
-* ### `void UpdateHealthBars()`
-
-The UpdateHealthBars function will modify the health bars to show current player and enemy health.
+- ### `void SetupForBossBattle()`
+  - The SetupForBossBattle function is a specific version of the setup that only applies when bossKoolaidMan collides with the player to initiate the battle.  It will overlay the window with the picBossBattle PictureBox and play the final_battle sound effect before the battle continues as normal.
 
 
-* ### `void btnAttack_Click(object sender, EventArgs e)`
-
-The btnAttack_Click function is triggered when the user clicks the attack button.  It allows the player to do damage to the enemy and vice versa.  
-
-
-* ### `void EnemyDamage(int amount)`
-
-The event function that causes the Enemy to take damage when the button is clicked.
+- ### `FrmBattle GetInstance(FrmLevel level, Enemy enemy)`
+  - The GetInstance function will create the FrmBattle window based on the enemy the player collided with to begin the battle.  It will the return this FrmBattle object. 
 
 
-* ### `void PlayerDamage(int amount)`
+- ### `void UpdateHealthBars()`
+  - The UpdateHealthBars function will modify the health bars to show current player and enemy health.
 
-The event function that causes the Player to take damage when the button is clicked.
+
+- ### `void btnAttack_Click(object sender, EventArgs e)`
+  - The btnAttack_Click function is triggered when the user clicks the attack button.  It allows the player to do damage to the enemy and vice versa.  
 
 
-* ### `void tmrFinalBattle_Tick(object sender, EventArgs e)`
+- ### `void EnemyDamage(int amount)`
+  - The event function that causes the Enemy to take damage when the button is clicked.
 
-The event function that increments the battle timer with each tick of tmrFinalBattle.
+
+- ### `void PlayerDamage(int amount)`
+  - The event function that causes the Player to take damage when the button is clicked.
+
+
+- ### `void tmrFinalBattle_Tick(object sender, EventArgs e)`
+  - The event function that increments the battle timer with each tick of tmrFinalBattle.
 
 
 # FrmLevel
