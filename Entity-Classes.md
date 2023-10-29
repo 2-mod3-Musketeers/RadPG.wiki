@@ -60,7 +60,10 @@ The `Enemy` class inherits from the [Character](https://github.com/2-mod3-Musket
 The `Entity` class is the top level class that all entity types inherit from.  The class's purpose is to define the standard characteristics of each of its subclasses.  Its child classes include: [Character](https://github.com/2-mod3-Musketeers/RadPG/wiki/Entity-Classes#character), [Enemy](https://github.com/2-mod3-Musketeers/RadPG/wiki/Entity-Classes#enemy), [Item](https://github.com/2-mod3-Musketeers/RadPG/wiki/Entity-Classes#item), [NPC](https://github.com/2-mod3-Musketeers/RadPG/wiki/Entity-Classes#npc), and [Player](https://github.com/2-mod3-Musketeers/RadPG/wiki/Entity-Classes#player).
 
 ## Item
+The `Item` class inherits from the [Entity](https://github.com/2-mod3-Musketeers/RadPG/wiki/Entity-Classes#entity) class. The purpose of this class is to create and contain item states and functions.
 
 ## NPC
+The `NPC` class inherits from the [Character](https://github.com/2-mod3-Musketeers/RadPG/wiki/Entity-Classes#character) class. The purpose of this class is to hold the status of any Non-Player Character's (NPC's) in the game.
 
 ## Player
+The `Player` class inherits from the [Character](https://github.com/2-mod3-Musketeers/RadPG/wiki/Entity-Classes#character) class. The purpose of this class is to record player status and perform operations on the player such as altering health.
