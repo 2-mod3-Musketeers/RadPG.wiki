@@ -9,7 +9,7 @@ To calculate the damage a character will give, a simple equation is used: `damag
 When dealing damage to a character (either player or non-player), another comparison is made. The total damage from the attack is compared to the target's [defense](https://github.com/2-mod3-Musketeers/RadPG/wiki/Entity-Classes#int-basedefense). If the damage exceeds the defense, then the target will take the damage. If not, then the target will take no damage.
 
 ### Battle Example
-The player, who chose the archetype Swordsman, just started a battle with an enemy minion. When the player clicks attack, a comparison is made in speed. The player's speed is 3 while the enemy has a speed of 2. Because the player's speed is higher, they will attack first. The player's damage is calculated to be 13. Because 13 is higher than the enemy's defense of 10, the enemy will take 13 damage. Because the enemy is still alive, the enemy will now make their damage calculations. This damage is 5. Because 5 is equal to the player's defense of 5, no damage will be taken by the player and combat will continue.
+The player, who chose the archetype Swordsman, just started a battle with an enemy minion. When the player clicks attack, a comparison is made in speed. The player's speed is 3 while the enemy has a speed of 2. Because the player's speed is higher, they will attack first. The player's base damage is 8 because of the archetype that they chose, the additional damage was randomized to be 5 which results in the total damage of 13. Because 13 is higher than the enemy's defense of 10, the enemy will take 13 damage. Because the enemy is still alive, the enemy will now make their damage calculations. This damage is 5. Because 5 is equal to the player's defense of 5, no damage will be taken by the player and combat will continue.
 
 ## Enemies
 
@@ -49,7 +49,7 @@ Along with these archetypes, more exist that are used for enemies and NPCs. Thes
   - Basic enemy that the player will encounter.
     - baseMaxHealth = 20
     - baseDefense = 0
-    - baseDamage = 5
+    - baseDamage = 10
     - baseSpeed = 2
     - archetypeDamage = 0
 
