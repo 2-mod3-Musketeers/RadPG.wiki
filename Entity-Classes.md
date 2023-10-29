@@ -53,6 +53,8 @@ The `Character` class is a superclass that inherits from the `Entity` class and 
 
 
 ## Enemy
+The `Enemy` inherits from the [Character](https://github.com/2-mod3-Musketeers/RadPG/wiki/Entity-Classes#character) class. The purpose of this class is to define the characteristics of each enemy in the game.
+
 
 ## Entity
 
