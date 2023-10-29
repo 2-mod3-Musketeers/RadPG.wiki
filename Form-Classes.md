@@ -86,7 +86,7 @@ The FrmLevel class creates the exploration window that contains the level.  Its 
 
 - ### `void FrmLevel_KeyDown(object sender, KeyEventArgs e)`
 
-Causes the player to move when a key is pressed.
+  - Causes the player to move when a key is pressed.
 
 
 - ### `void FrmLevel_KeyUp(object sender, KeyEventArgs e)`
