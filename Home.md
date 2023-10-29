@@ -9,6 +9,10 @@ Please to choose your topic of interest from the sidebar on the right or from th
 - ## Form
   - [FrmBattle](https://github.com/2-mod3-Musketeers/RadPG/wiki/Form-Classes#frmbattle)
   - [FrmLevel](https://github.com/2-mod3-Musketeers/RadPG/wiki/Form-Classes#frmlevel)
+- ## Other
+  - [Tile](https://github.com/2-mod3-Musketeers/RadPG/wiki/Other-Classes#tile)
+  - [Wall](https://github.com/2-mod3-Musketeers/RadPG/wiki/Other-Classes#wall)
+  - [Program](https://github.com/2-mod3-Musketeers/RadPG/wiki/Other-Classes#program)
 
 
 # Gameplay
