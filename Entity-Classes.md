@@ -22,28 +22,30 @@ Each archetype is then created as a class that implements the `Archetype` interf
 These archetypes will be used for the player, enemies, and future NPCs to allow for cohesive and decoupled gameplay.
 
 ## Character
+The `Character` class is a superclass that inherits from the `Entity` class and has [Player](https://github.com/2-mod3-Musketeers/RadPG/wiki/Entity-Classes#player), [Enemy](https://github.com/2-mod3-Musketeers/RadPG/wiki/Entity-Classes#enemy), and [NPC](https://github.com/2-mod3-Musketeers/RadPG/wiki/Entity-Classes#npc) as children. The purpose of this class is to define the behavior and characteristics of all entities within the game that the player can interact with.
+
 ### Fields
  - #### `Action<int> AttackEvent`
  - #### `Inventory Inventory`
-    - Defines an Inventory with a weapon, armor, utility item, and backpack.
+    - Defines an Inventory with a weapon, armor, utility item, and backpack. More information about this inventory can be found at the [Inventory](https://github.com/2-mod3-Musketeers/RadPG/wiki/Other-Classes#inventory) page.
  - #### `String Name`
     - Defines the Character's name.
  - #### `PlayerArchetype archetype`
-    - Defines the Character's archetype.
+    - Defines the archetype that will be used be the character. For more information about archetypes, visit the [Archetypes](https://github.com/2-mod3-Musketeers/RadPG/wiki/Entity-Classes#archetype) page.
  - #### `int defense`
-    - Defines the character's resistance to attacks.
+    - Defines the character's resistance to attacks using a combination of both the [archetype's defense](https://github.com/2-mod3-Musketeers/RadPG/wiki/Entity-Classes#int-basedefense) and any additional defense provided by items. For more information about defense in gameplay visit the [combat](https://github.com/2-mod3-Musketeers/RadPG/wiki/Gameplay#combat) page.
  - #### `int damage`
-    - Defines the character's damage.
+    - Defines the character's damage. This is based on the combination of the character's [archetype damage](https://github.com/2-mod3-Musketeers/RadPG/wiki/Entity-Classes#int-basedamage) and any additional damage provided by items/abilities. For more information about how defense is calculated visit the [attacking](https://github.com/2-mod3-Musketeers/RadPG/wiki/Gameplay#attacking) page under the combat section in gameplay.
  - #### `int speed`
-    - Defines the character's speed in combat
+    - Defines the character's speed in combat. Like damage and defense, this too is based on the [archetype's speed](https://github.com/2-mod3-Musketeers/RadPG/wiki/Entity-Classes#int-basespeed) and items/abilities. For more information about how speed interacts with combat and movement, visit the [gameplay](https://github.com/2-mod3-Musketeers/RadPG/wiki/Gameplay) page.
  - #### `int Health`
-    - Defines the character's current health
+    - Defines the character's current health.
  - #### `int MaxHealth`
-    - Defines the charcter's maximum health. Defined by Archetype.
+    - Defines the character's maximum health. Defined by [archetype's base max health](https://github.com/2-mod3-Musketeers/RadPG/wiki/Entity-Classes#int-basemaxhealth).
 
 ### Methods
  - #### `void OnAttack(int amount)`
-    - Run when an attack is made, takes a modifier to the amount added to health. -1 removes 1 * strength from opponent's health;
+    - This method is called when an attack is made, either against the player or against an enemy/NPC. The method takes a modifier to the amount added to health. -1 removes 1 * strength from opponent's health.
  - #### `void AlterHealth(int amount)`
     - Add to or Subtract from a Character's Health
  - #### `void RestoreHealth()`
