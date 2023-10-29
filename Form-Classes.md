@@ -6,6 +6,16 @@ Creates the battle window.  The battle instance is determined by which enemy the
 
 ## Fields
 
+- #### `FrmBattle instance`
+  - The current FrmBattle instance which is determined by the Enemy the Player collides with in the exploration window.
+
+- #### `Enemy enemy`
+  - The 
+
+- #### `Player player`
+
+- #### `FrmLevel form`
+
 
 ## Methods
 
