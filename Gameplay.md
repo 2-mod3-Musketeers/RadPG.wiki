@@ -2,10 +2,7 @@
 This section will explain how movement works within the game.
 
 ## Controls
-- w -- Move up
-- a -- Move left
-- s -- Move down
-- d -- Move right
+Use WASD to move.
 
 ## Terrain
 Certain terrain will have effects on the Player's movement speed.
