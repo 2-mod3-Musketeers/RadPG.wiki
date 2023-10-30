@@ -85,11 +85,9 @@ The `Enemy` class inherits from the [Character](https://github.com/2-mod3-Musket
 ### Fields
 - #### `Color Color`
   - Defines the background color that will be present on the battle window for a particular Enemy.
-- #### `Image Img`
-  - Defines the image representing the particular Enemy.
 
 
-## Item : Entity
+## Item : [Entity](https://github.com/2-mod3-Musketeers/RadPG/wiki/Entity-Classes#entity)
 The `Item` class inherits from the [Entity](https://github.com/2-mod3-Musketeers/RadPG/wiki/Entity-Classes#entity) class. The purpose of this class is to create and contain item states and functions.
 
 ### Fields
