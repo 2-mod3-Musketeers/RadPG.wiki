@@ -1,13 +1,19 @@
-
-
-
 # Combat
 Here we will explain how the combat works within the game.
 
 ## Attacking
+Here we will walk through each of the steps of battle and how the different attributes effect combat.
+
+### Speed
 When inside a battle, the player can click the "attack" button. When this happens, a comparison is made between the player's and the enemy's [speed](https://github.com/2-mod3-Musketeers/RadPG/wiki/Entity-Classes#int-basespeed). If the player has a higher speed than the enemy they will attack first, if not then the enemy will.
 
-To calculate the damage a character will give, a simple equation is used: `damage + rand.Next(1, archetype.archetypeDamage + 1)`. `damage` is the total damage from the player's [baseDamage](https://github.com/2-mod3-Musketeers/RadPG/wiki/Entity-Classes#int-basedamage) and any additional damage from items/abilities. `rand.Next(1, archetype.archetypeDamage + 1)` creates a random number that ranges from 1 to the additional damage found in the archetype. This damage emulates the potency of an attack with a "critical" ultimately meaning double damage on an attack. The `+1` is there because the `rand.Next()` method is exclusive.
+### Defense
+Next, we must determine if the attack by the player is a hit or a miss. To do this, we generate a random number from 1 - 20 and compare it with the adversaries [defense](https://github.com/2-mod3-Musketeers/RadPG/wiki/Supplemental-Classes#int-basedefense). If the random number is a 20, then the hit is declared a critical hit. Otherwise, the character's [hit modifier](https://github.com/2-mod3-Musketeers/RadPG/wiki/Supplemental-Classes#int-hitmod) is applied to the number. This is to emulate a character's skill in combat.
+
+If this final number is greater than the adversary's defense, then the adversary is hit, and damage is calculated. If the number is less than the adversary's defense, then the adversary is not hit, and combat continues.
+
+### Damage
+To calculate the damage a character will give, a simple equation is used: `damage + randomNumber(1, baseDamage + 1)`. `damage` is the total damage from the player's [baseDamage](https://github.com/2-mod3-Musketeers/RadPG/wiki/Entity-Classes#int-basedamage) and any additional damage from items/abilities. `randomNumber(1, baseDamage)` creates a random number that ranges from 1 to the baseDamage found in the archetype. This damage emulates the potency of an attack.
 
 When dealing damage to a character (either player or non-player), another comparison is made. The total damage from the attack is compared to the target's [defense](https://github.com/2-mod3-Musketeers/RadPG/wiki/Entity-Classes#int-basedefense). If the damage exceeds the defense, then the target will take the damage. If not, then the target will take no damage.
 
@@ -28,33 +34,40 @@ From the archetypes in the game, these are those that are available to the playe
   - This archetype is all about taking damage. Players with this archetype will have increased defense and health allowing them to take hit after hit. However, their damage and speed will be lower as it takes them a while to move around with all that armor on. The stats of the Tank archetype are as follows:
     - baseMaxHealth = 100
     - baseDefense = 10
-    - baseDamage = 5
+    - baseDamage = 2
     - baseSpeed = 0
-    - archetypeDamage = 5
+    - hitMod = 2
 - ### Rogue
   - If you like sneaking around, being fast, and fighting only when you have to then this archetype is for you. Players that choose this archetype will have increased speed and damage to quickly take out enemies. They must be careful however, as their low health will mean big trouble if they come across an enemy that takes too long to defeat. Here are the stats for the Rogue archetype:
     - baseMaxHealth = 20
-    - baseDefense = 2
+    - baseDefense = 10
     - baseDamage = 10
     - baseSpeed = 5
-    - archetypeDamage = 10
+    - hitMod = 5
 - ### Swordsman
   - Some players like to forge their own path and make a build that works with them instead of working with a build. The Swordsman archetype supports that playstyle. Their stats are mid-ranged, but they are very versatile and allow for many different combinations of items and abilities. The stats for the Swordsman archetype are:
     - baseMaxHealth = 50
     - baseDefense = 5
     - baseDamage = 8
     - baseSpeed = 2
-    - archetypeDamage = 8
+    - hitMod = 3
 
 ## Enemy Archetypes
 Along with these archetypes, more exist that are used for enemies and NPCs. These archetypes are not available to the player:
 - ### Minion
   - Basic enemy that the player will encounter.
     - baseMaxHealth = 20
-    - baseDefense = 0
-    - baseDamage = 10
+    - baseDefense = 10
+    - baseDamage = 5
     - baseSpeed = 2
-    - archetypeDamage = 0
+    - hitMod = 0
+- ### Boss
+  - A typical boss that the player will encounter
+    - baseMaxHealth = 100
+    - baseDefense = 18
+    - baseDamage = 10
+    - baseSpeed = 5
+    - hitMod = 10
 
 # Inventory
 
