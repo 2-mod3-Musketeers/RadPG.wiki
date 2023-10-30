@@ -114,10 +114,10 @@ The `Terrain` class handles the generation of the level.  The level is assembled
     - Defines the Walls position
 
 ## Program
-  - `Program()`
-  - The Program class contains starts the execution of all code within the codebase.
+The Program class contains starts the execution of all code within the codebase.
 
-- ### `void Main(String[] args)`
+### Methods
+- #### `void Main(String[] args)`
   - The Main function creates the FrmLevel that will be used until the program is ended.
 
 
