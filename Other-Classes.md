@@ -64,6 +64,27 @@ The `Inventory` class keeps track of any items the Player picks up and ensures t
 
 
 ## Terrain
+The `Terrain` class handles the generation of the level.  The level is assembled using "Tile's" which have different effects that limit the movement speed of the Player.  The level's overall terrain is generated using a seed which makes each level generation unique if a different seed is used.
+
+### Fields
+- #### `List<Item> Items`
+  - Defines the list that tracks the Items that are added to the level.
+- #### `List<Wall> Walls`
+  - Defines the list that tracks the Walls that are added to the level.
+- #### `List<Tile> Tiles`
+  - Defines the list that tracks the Tiles that are added to the level.
+
+### Methods
+- #### `void AddWall(Wall wall)`
+  - Adds the specified Wall to the Walls list.
+- #### `void AddItem (Item item)`
+  - Adds the specified Item to the Items list.
+- #### `void AddTile(Tile tile)`
+  - Adds the specified Tile to the Tiles list.
+- #### `void GenerateTerrain(int height, int width, int seed, double amplification = 0)`
+  - Randomly generates the level based on the given seed.
+- #### `PictureBox MakePictureBox(Bitmap pic, Point location)`
+  - Creates a PictureBox using the given Bitmap at the given location.
 
 ## Tile
  - `Tile(PictureBox Pic, EffectType Effect)`
