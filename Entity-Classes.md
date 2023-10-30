@@ -56,11 +56,36 @@ The `Character` class is a superclass that inherits from the `Entity` class and 
 The `Enemy` class inherits from the [Character](https://github.com/2-mod3-Musketeers/RadPG/wiki/Entity-Classes#character) class. The purpose of this class is to define the characteristics of each enemy in the game.
 
 ### Fields
-
+- #### `Color Color`
+  - Defines the background color that will be present on the battle window for a particular Enemy.
+- #### `Image Img`
+  - Defines the image representing the particular Enemy.
 
 
 ## Entity
 The `Entity` class is the top level class that all entity types inherit from.  The class's purpose is to define the standard characteristics of each of its subclasses.  Its subclasses include: [Character](https://github.com/2-mod3-Musketeers/RadPG/wiki/Entity-Classes#character), [Enemy](https://github.com/2-mod3-Musketeers/RadPG/wiki/Entity-Classes#enemy), [Item](https://github.com/2-mod3-Musketeers/RadPG/wiki/Entity-Classes#item), [NPC](https://github.com/2-mod3-Musketeers/RadPG/wiki/Entity-Classes#npc), and [Player](https://github.com/2-mod3-Musketeers/RadPG/wiki/Entity-Classes#player).
+
+### Fields
+- #### `int GO_INC = 3`
+  - Defines the increment that the Entity will move per movement tick.
+- #### `PictureBox Pic`
+  - Defines the PictureBox control used to represent the Entity.
+- #### `Position MoveSpeed`
+  - Defines the movement speed of the Entity.
+- #### `Position LastPosition`
+  - Defines the last position the Entity was in prior to moving.  Used to restore the position given certain conditions.
+- #### `Collider Collider`
+  - Defines the Entity boundary to help register collision events.
+- #### `Rectangle Size`
+  - Defines the length and width of the entity.  Represented using a Rectangle object.
+- #### `Position Position`
+  - Defines the current Position of the Entity.
+- #### `string Name`
+  - Defines the name of the Entity.
+- #### `Facing facing`
+  - Defines the direction the Entity is facing.
+
+### Methods
 
 ## Item
 The `Item` class inherits from the [Entity](https://github.com/2-mod3-Musketeers/RadPG/wiki/Entity-Classes#entity) class. The purpose of this class is to create and contain item states and functions.
