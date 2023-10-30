@@ -21,8 +21,6 @@ Each archetype is then created as a class that implements the `Archetype` interf
 
 These archetypes will be used for the player, enemies, and future NPCs to allow for cohesive and decoupled gameplay.
 
-## Game
-The `Game` class is meant to contain references to objects and variables that affect the entire game such as a reference to the Player object.
 
 ## Collider
 The `Collider` class creates a rectangle (typically around an Entity) that triggers an event when it intersects with another Collider.  For example, the Player's Collider intersecting an Enemy's Collider will trigger a battle.
@@ -96,16 +94,26 @@ The `Terrain` class handles the generation of the level.  The level is assembled
   - Defines the list that tracks the Walls that are added to the level.
 - #### `List<Tile> Tiles`
   - Defines the list that tracks the Tiles that are added to the level.
+- #### `GridWidth`
+  - Defines how many tiles can be placed horizontally.
+- #### `GridHeight`
+  - Defines how many tiles can be placed vertically.
+- ### `TileSize`
+  - Defines the Pixel size of the Tiles
 
 ### Methods
 - #### `void AddWall(Wall wall)`
   - Adds the specified Wall to the Walls list.
+
 - #### `void AddItem (Item item)`
   - Adds the specified Item to the Items list.
+
 - #### `void AddTile(Tile tile)`
   - Adds the specified Tile to the Tiles list.
+
 - #### `void GenerateTerrain(int height, int width, int seed, double amplification = 0)`
-  - Randomly generates the level based on the given seed.
+  - Randomly generates the level based on the given seed and optional amplification.
+
 - #### `PictureBox MakePictureBox(Bitmap pic, Point location)`
   - Creates a PictureBox using the given Bitmap at the given location.
 
@@ -143,6 +151,8 @@ The Program class starts the execution of all code within the codebase.
 - #### `void Main(String[] args)`
   - The Main function creates the FrmLevel that will be used until the program is ended.
 
+## Game
+The `Game` class is meant to contain references to objects and variables that affect the entire game such as a reference to the Player object.
 
 
 
