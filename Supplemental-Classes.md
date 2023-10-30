@@ -10,10 +10,8 @@ Archetypes are implemented using an interface named `Archetype`. This interface 
   - This field defines the base damage of the archetype. Like health, the archetype's damage can be increased by abilities or items. For that reason, we call it `baseDamage` instead of `damage`.
 - #### `int baseSpeed`
   - This field defines the base speed of the archetype. For further information on speed and its influence on combat and mobility, see the [combat](https://github.com/2-mod3-Musketeers/RadPG/wiki/Gameplay#combat) and mobility pages.
-- #### `int archetypeDamage`
-  - This field defines the extra variable damage that the archetype inflicts when attacking. This extra damage is explained further in the [combat](https://github.com/2-mod3-Musketeers/RadPG/wiki/Gameplay#combat) page.
-- #### `PictureBox image`
-  - This field defines the image that will be used to represent the character that has this archetype.
+- #### `int hitMod`
+  - This field defines the extra bonus that the archetype gives when determining if the attack will hit. This hit modifier is explained further in the [combat](https://github.com/2-mod3-Musketeers/RadPG/wiki/Gameplay#combat) page.
 
 For a listing and explanation of the Player and Enemy archetypes, visit the [archetypes](https://github.com/2-mod3-Musketeers/RadPG/wiki/Gameplay#archetypes) page in the gameplay section.
 
