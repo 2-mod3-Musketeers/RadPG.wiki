@@ -61,10 +61,13 @@ Along with these archetypes, more exist that are used for enemies and NPCs. Thes
 ## Items
 
 ### Dropping Items
+Items can be dropped from the Player's Backpack using the inventory screen.
 
 ### Equipping Items
+Items can be equipped from the Player's Backpack using the inventory screen.
 
 ### Picking Up Items
+Items can be picked up by walking over them.
 
 # Movement
 This section will explain how movement works within the game.
