@@ -1,3 +1,66 @@
+# Movement
+This section will explain how movement works within the game.
+
+## Controls
+- w -- Move up
+- a -- Move left
+- s -- Move down
+- d -- Move right
+
+## Terrain
+Certain terrain will have effects on the Player's movement speed.
+
+### Bricks
+Bricks will cause the player to move quickly.
+
+![tile_bricks](https://github.com/2-mod3-Musketeers/RadPG/assets/35932971/05c96ef8-daa9-4fd3-93d5-a90ec9a97cdc)![tile_bricks](https://github.com/2-mod3-Musketeers/RadPG/assets/35932971/05c96ef8-daa9-4fd3-93d5-a90ec9a97cdc)![tile_bricks](https://github.com/2-mod3-Musketeers/RadPG/assets/35932971/05c96ef8-daa9-4fd3-93d5-a90ec9a97cdc)![tile_bricks](https://github.com/2-mod3-Musketeers/RadPG/assets/35932971/05c96ef8-daa9-4fd3-93d5-a90ec9a97cdc)![tile_bricks](https://github.com/2-mod3-Musketeers/RadPG/assets/35932971/05c96ef8-daa9-4fd3-93d5-a90ec9a97cdc)![tile_bricks](https://github.com/2-mod3-Musketeers/RadPG/assets/35932971/05c96ef8-daa9-4fd3-93d5-a90ec9a97cdc)
+
+### Clear Water
+Clear water will cause the player to move very slowly.
+
+![tile_water_clear](https://github.com/2-mod3-Musketeers/RadPG/assets/35932971/c271de9a-995e-4ad4-8164-453cadf0d09a)![tile_water_clear](https://github.com/2-mod3-Musketeers/RadPG/assets/35932971/c271de9a-995e-4ad4-8164-453cadf0d09a)![tile_water_clear](https://github.com/2-mod3-Musketeers/RadPG/assets/35932971/c271de9a-995e-4ad4-8164-453cadf0d09a)![tile_water_clear](https://github.com/2-mod3-Musketeers/RadPG/assets/35932971/c271de9a-995e-4ad4-8164-453cadf0d09a)![tile_water_clear](https://github.com/2-mod3-Musketeers/RadPG/assets/35932971/c271de9a-995e-4ad4-8164-453cadf0d09a)![tile_water_clear](https://github.com/2-mod3-Musketeers/RadPG/assets/35932971/c271de9a-995e-4ad4-8164-453cadf0d09a)
+
+### Cobblestone
+Cobblestone will have no effect on player movement speed.
+
+![tile_cobblestone](https://github.com/2-mod3-Musketeers/RadPG/assets/35932971/4da01760-e792-42d1-9d8b-b5a3fbce79a6)![tile_cobblestone](https://github.com/2-mod3-Musketeers/RadPG/assets/35932971/4da01760-e792-42d1-9d8b-b5a3fbce79a6)![tile_cobblestone](https://github.com/2-mod3-Musketeers/RadPG/assets/35932971/4da01760-e792-42d1-9d8b-b5a3fbce79a6)![tile_cobblestone](https://github.com/2-mod3-Musketeers/RadPG/assets/35932971/4da01760-e792-42d1-9d8b-b5a3fbce79a6)![tile_cobblestone](https://github.com/2-mod3-Musketeers/RadPG/assets/35932971/4da01760-e792-42d1-9d8b-b5a3fbce79a6)![tile_cobblestone](https://github.com/2-mod3-Musketeers/RadPG/assets/35932971/4da01760-e792-42d1-9d8b-b5a3fbce79a6)
+
+### Dark Grass
+Dark grass will have no effect on player movement speed.
+
+![tile_grass_dark](https://github.com/2-mod3-Musketeers/RadPG/assets/35932971/0c35e754-a26d-45dd-aead-478d5457ba8b)![tile_grass_dark](https://github.com/2-mod3-Musketeers/RadPG/assets/35932971/0c35e754-a26d-45dd-aead-478d5457ba8b)![tile_grass_dark](https://github.com/2-mod3-Musketeers/RadPG/assets/35932971/0c35e754-a26d-45dd-aead-478d5457ba8b)![tile_grass_dark](https://github.com/2-mod3-Musketeers/RadPG/assets/35932971/0c35e754-a26d-45dd-aead-478d5457ba8b)![tile_grass_dark](https://github.com/2-mod3-Musketeers/RadPG/assets/35932971/0c35e754-a26d-45dd-aead-478d5457ba8b)![tile_grass_dark](https://github.com/2-mod3-Musketeers/RadPG/assets/35932971/0c35e754-a26d-45dd-aead-478d5457ba8b)
+
+### Dirt Path
+Dirt paths will have no effect on player movement speed.
+
+![tile_dirt_path](https://github.com/2-mod3-Musketeers/RadPG/assets/35932971/59a4d148-b905-401b-adb2-91d1afae94e0)![tile_dirt_path](https://github.com/2-mod3-Musketeers/RadPG/assets/35932971/59a4d148-b905-401b-adb2-91d1afae94e0)![tile_dirt_path](https://github.com/2-mod3-Musketeers/RadPG/assets/35932971/59a4d148-b905-401b-adb2-91d1afae94e0)![tile_dirt_path](https://github.com/2-mod3-Musketeers/RadPG/assets/35932971/59a4d148-b905-401b-adb2-91d1afae94e0)![tile_dirt_path](https://github.com/2-mod3-Musketeers/RadPG/assets/35932971/59a4d148-b905-401b-adb2-91d1afae94e0)![tile_dirt_path](https://github.com/2-mod3-Musketeers/RadPG/assets/35932971/59a4d148-b905-401b-adb2-91d1afae94e0)
+
+### Grassy Water
+Grassy water will cause the player to move very slowly.
+
+![tile_water_grassy](https://github.com/2-mod3-Musketeers/RadPG/assets/35932971/4699914d-5cc8-432b-bbeb-83ceaa4a9b4d)![tile_water_grassy](https://github.com/2-mod3-Musketeers/RadPG/assets/35932971/4699914d-5cc8-432b-bbeb-83ceaa4a9b4d)![tile_water_grassy](https://github.com/2-mod3-Musketeers/RadPG/assets/35932971/4699914d-5cc8-432b-bbeb-83ceaa4a9b4d)![tile_water_grassy](https://github.com/2-mod3-Musketeers/RadPG/assets/35932971/4699914d-5cc8-432b-bbeb-83ceaa4a9b4d)![tile_water_grassy](https://github.com/2-mod3-Musketeers/RadPG/assets/35932971/4699914d-5cc8-432b-bbeb-83ceaa4a9b4d)![tile_water_grassy](https://github.com/2-mod3-Musketeers/RadPG/assets/35932971/4699914d-5cc8-432b-bbeb-83ceaa4a9b4d)
+
+### Light Grass
+Light grass will have no effect on player movement speed.
+
+![tile_grass_light](https://github.com/2-mod3-Musketeers/RadPG/assets/35932971/94b3cd1a-d26b-4cc5-939b-12a99d67f833)![tile_grass_light](https://github.com/2-mod3-Musketeers/RadPG/assets/35932971/94b3cd1a-d26b-4cc5-939b-12a99d67f833)![tile_grass_light](https://github.com/2-mod3-Musketeers/RadPG/assets/35932971/94b3cd1a-d26b-4cc5-939b-12a99d67f833)![tile_grass_light](https://github.com/2-mod3-Musketeers/RadPG/assets/35932971/94b3cd1a-d26b-4cc5-939b-12a99d67f833)![tile_grass_light](https://github.com/2-mod3-Musketeers/RadPG/assets/35932971/94b3cd1a-d26b-4cc5-939b-12a99d67f833)![tile_grass_light](https://github.com/2-mod3-Musketeers/RadPG/assets/35932971/94b3cd1a-d26b-4cc5-939b-12a99d67f833)
+
+### Mossy Cobblestone
+Mossy cobblestone will have no effect on player movement speed.
+
+![tile_cobblestone_mossy](https://github.com/2-mod3-Musketeers/RadPG/assets/35932971/d4d3fe9d-5ebd-4101-90fd-bafa989e2078)![tile_cobblestone_mossy](https://github.com/2-mod3-Musketeers/RadPG/assets/35932971/d4d3fe9d-5ebd-4101-90fd-bafa989e2078)![tile_cobblestone_mossy](https://github.com/2-mod3-Musketeers/RadPG/assets/35932971/d4d3fe9d-5ebd-4101-90fd-bafa989e2078)![tile_cobblestone_mossy](https://github.com/2-mod3-Musketeers/RadPG/assets/35932971/d4d3fe9d-5ebd-4101-90fd-bafa989e2078)![tile_cobblestone_mossy](https://github.com/2-mod3-Musketeers/RadPG/assets/35932971/d4d3fe9d-5ebd-4101-90fd-bafa989e2078)![tile_cobblestone_mossy](https://github.com/2-mod3-Musketeers/RadPG/assets/35932971/d4d3fe9d-5ebd-4101-90fd-bafa989e2078)
+
+### Sand
+Sand will cause the player to move slowly.
+
+![tile_sand](https://github.com/2-mod3-Musketeers/RadPG/assets/35932971/f4f16409-b147-4fe9-9034-1d2fcfe63d3f)![tile_sand](https://github.com/2-mod3-Musketeers/RadPG/assets/35932971/f4f16409-b147-4fe9-9034-1d2fcfe63d3f)![tile_sand](https://github.com/2-mod3-Musketeers/RadPG/assets/35932971/f4f16409-b147-4fe9-9034-1d2fcfe63d3f)![tile_sand](https://github.com/2-mod3-Musketeers/RadPG/assets/35932971/f4f16409-b147-4fe9-9034-1d2fcfe63d3f)![tile_sand](https://github.com/2-mod3-Musketeers/RadPG/assets/35932971/f4f16409-b147-4fe9-9034-1d2fcfe63d3f)![tile_sand](https://github.com/2-mod3-Musketeers/RadPG/assets/35932971/f4f16409-b147-4fe9-9034-1d2fcfe63d3f)
+
+### Stonebrick
+Stonebrick will cause the player to move quickly.
+
+![tile_stonebrick](https://github.com/2-mod3-Musketeers/RadPG/assets/35932971/6bdb689a-c5a4-4c58-94ad-93e7a90c7848)![tile_stonebrick](https://github.com/2-mod3-Musketeers/RadPG/assets/35932971/6bdb689a-c5a4-4c58-94ad-93e7a90c7848)![tile_stonebrick](https://github.com/2-mod3-Musketeers/RadPG/assets/35932971/6bdb689a-c5a4-4c58-94ad-93e7a90c7848)![tile_stonebrick](https://github.com/2-mod3-Musketeers/RadPG/assets/35932971/6bdb689a-c5a4-4c58-94ad-93e7a90c7848)![tile_stonebrick](https://github.com/2-mod3-Musketeers/RadPG/assets/35932971/6bdb689a-c5a4-4c58-94ad-93e7a90c7848)![tile_stonebrick](https://github.com/2-mod3-Musketeers/RadPG/assets/35932971/6bdb689a-c5a4-4c58-94ad-93e7a90c7848)
+
+
 # Combat
 Here we will explain how the combat works within the game.
 
