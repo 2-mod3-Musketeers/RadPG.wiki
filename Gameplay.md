@@ -86,7 +86,9 @@ Items can be picked up by walking over them.
 This section will explain how movement works within the game.
 
 ## Controls
-Use WASD to move.
+Use W A S D to move.
+E opens and closes the Inventory.
+Escape opens the pause Menu.
 
 ## Terrain
 Certain terrain will have effects on the player's movement speed.
