@@ -43,7 +43,7 @@ The `Entity` class is the top level class that all entity types inherit from.  T
 - #### `void SetEntityPosition(Position pos)`
   - Sets the current Entity Position to the input Position.
 
-## Character : [Entity](https://github.com/2-mod3-Musketeers/RadPG/wiki/Entity-Classes#entity)
+## Character
 The `Character` class is a superclass that inherits from the `Entity` class and has [Player](https://github.com/2-mod3-Musketeers/RadPG/wiki/Entity-Classes#player), [Enemy](https://github.com/2-mod3-Musketeers/RadPG/wiki/Entity-Classes#enemy), and [NPC](https://github.com/2-mod3-Musketeers/RadPG/wiki/Entity-Classes#npc) as children. The purpose of this class is to define the behavior and characteristics of all entities within the game that the player can interact with.
 
 ### Fields
@@ -73,13 +73,13 @@ The `Character` class is a superclass that inherits from the `Entity` class and 
  - #### `void RestoreHealth()`
     - Restores a Character's Health to maximum.
 
-## Player : [Character](https://github.com/2-mod3-Musketeers/RadPG/wiki/Entity-Classes#character--entity)
+## Player
 The `Player` class inherits from the [Character](https://github.com/2-mod3-Musketeers/RadPG/wiki/Entity-Classes#character) class. The purpose of this class is to record player status and perform operations on the player such as altering health.
 
-## NPC : [Character](https://github.com/2-mod3-Musketeers/RadPG/wiki/Entity-Classes#character--entity)
+## NPC
 The `NPC` class inherits from the [Character](https://github.com/2-mod3-Musketeers/RadPG/wiki/Entity-Classes#character) class. The purpose of this class is to hold the status of any Non-Player Character's (NPC's) in the game.
 
-## Enemy : [Character](https://github.com/2-mod3-Musketeers/RadPG/wiki/Entity-Classes#character--entity)
+## Enemy
 The `Enemy` class inherits from the [Character](https://github.com/2-mod3-Musketeers/RadPG/wiki/Entity-Classes#character) class. The purpose of this class is to define the characteristics of each enemy in the game.
 
 ### Fields
@@ -87,7 +87,7 @@ The `Enemy` class inherits from the [Character](https://github.com/2-mod3-Musket
   - Defines the background color that will be present on the battle window for a particular Enemy.
 
 
-## Item : [Entity](https://github.com/2-mod3-Musketeers/RadPG/wiki/Entity-Classes#entity)
+## Item
 The `Item` class inherits from the [Entity](https://github.com/2-mod3-Musketeers/RadPG/wiki/Entity-Classes#entity) class. The purpose of this class is to create and contain item states and functions.
 
 ### Fields
