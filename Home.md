@@ -19,3 +19,4 @@ Please to choose your topic of interest from the sidebar on the right or from th
 - [Combat](https://github.com/2-mod3-Musketeers/RadPG/wiki/Gameplay#combat)
 - [Archetypes](https://github.com/2-mod3-Musketeers/RadPG/wiki/Gameplay#archetypes)
 - [Inventory](https://github.com/2-mod3-Musketeers/RadPG/wiki/Gameplay#inventory)
+- [Movement](https://github.com/2-mod3-Musketeers/RadPG/wiki/Gameplay#movement)
