@@ -97,9 +97,9 @@ The `Terrain` class handles the generation of the level.  The level is assembled
  - #### `PictureBox Pic`
     - Defines the PictureBox on the screen
  - #### `Collider Collider`
-    - Defines the Collider of the Wall for character's running into it.
+    - Defines the Collider of the Tile for character walking into it.
  - #### `Position Position`
-    - Defines the Walls position
+    - Defines the Tile's position
 
 ## Wall
  - `Wall(PictureBox Pic)`
