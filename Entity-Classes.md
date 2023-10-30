@@ -86,6 +86,26 @@ The `Entity` class is the top level class that all entity types inherit from.  T
   - Defines the direction the Entity is facing.
 
 ### Methods
+- #### `void Move()`
+  - Changes the Entity Position based on the MoveSpeed field which also accounts for direction.
+- #### `void MoveBack()`
+  - Sets the current Position of the Entity to its last Position.
+- #### `void MoveLeft()`
+  - Changes the direction of the MoveSpeed field to go left.
+- #### `void MoveRight()`
+  - Changes the direction of the MoveSpeed field to go right.
+- #### `void MoveUp()`
+  - Changes the direction of the MoveSpeed field to go up.
+- #### `void MoveDown()`
+  - Changes the direction of the MoveSpeed field to go down.
+- #### `void ResetMoveSpeed()`
+  - Sets the MoveSpeed field to be zero (not moving).
+- #### `void RemoveEntity()`
+  - Changes the position of the Entity and Collider to be offscreen while making it invisible.
+- #### `void RestoreEntity()`
+  - Changes the Entity Position to be its LastPosition and makes it visible.  Meant to be used after the RemoveEntity() function to put it back into its previous Position.
+- #### `void SetEntityPosition(Position pos)
+  - Sets the current Entity Position to the input Position.
 
 ## Item
 The `Item` class inherits from the [Entity](https://github.com/2-mod3-Musketeers/RadPG/wiki/Entity-Classes#entity) class. The purpose of this class is to create and contain item states and functions.
