@@ -4,12 +4,17 @@ Please to choose your topic of interest from the sidebar on the right or from th
 
 # Classes
 - ## Entity
-  - [Archetype](https://github.com/2-mod3-Musketeers/RadPG/wiki/Entity-Classes#archetype)
+  - [Entity](https://github.com/2-mod3-Musketeers/RadPG/wiki/Entity-Classes#entity)
   - [Character](https://github.com/2-mod3-Musketeers/RadPG/wiki/Entity-Classes#character)
+  - [Item](https://github.com/2-mod3-Musketeers/RadPG/wiki/Entity-Classes#item)
 - ## Form
   - [FrmBattle](https://github.com/2-mod3-Musketeers/RadPG/wiki/Form-Classes#frmbattle)
   - [FrmLevel](https://github.com/2-mod3-Musketeers/RadPG/wiki/Form-Classes#frmlevel)
-- ## Other
+- ## Supplemental
+  - [Archetype](https://github.com/2-mod3-Musketeers/RadPG/wiki/Entity-Classes#archetype)
+  - [Collider](https://github.com/2-mod3-Musketeers/RadPG/wiki/Supplemental-Classes#collider)
+  - [Inventory](https://github.com/2-mod3-Musketeers/RadPG/wiki/Supplemental-Classes#inventory)
+  - [Terrain](https://github.com/2-mod3-Musketeers/RadPG/wiki/Supplemental-Classes#terrain)
   - [Tile](https://github.com/2-mod3-Musketeers/RadPG/wiki/Other-Classes#tile)
   - [Wall](https://github.com/2-mod3-Musketeers/RadPG/wiki/Other-Classes#wall)
   - [Program](https://github.com/2-mod3-Musketeers/RadPG/wiki/Other-Classes#program)
