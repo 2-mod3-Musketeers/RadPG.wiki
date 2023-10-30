@@ -10,6 +10,7 @@ Please to choose your topic of interest from the sidebar on the right or from th
 - ## Form
   - [FrmBattle](https://github.com/2-mod3-Musketeers/RadPG/wiki/Form-Classes#frmbattle)
   - [FrmLevel](https://github.com/2-mod3-Musketeers/RadPG/wiki/Form-Classes#frmlevel)
+  - [FrmIventory](https://github.com/2-mod3-Musketeers/RadPG/wiki/Form-Classes#frminventory)
 - ## Supplemental
   - [Archetype](https://github.com/2-mod3-Musketeers/RadPG/wiki/Entity-Classes#archetype)
   - [Collider](https://github.com/2-mod3-Musketeers/RadPG/wiki/Supplemental-Classes#collider)
