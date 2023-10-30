@@ -73,7 +73,7 @@ This section will explain how movement works within the game.
 Use WASD to move.
 
 ## Terrain
-Certain terrain will have effects on the Player's movement speed.
+Certain terrain will have effects on the player's movement speed.
 
 ### Bricks
 Bricks will cause the player to move quickly.
