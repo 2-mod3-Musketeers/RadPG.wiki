@@ -66,7 +66,7 @@ The `Enemy` class inherits from the [Character](https://github.com/2-mod3-Musket
 The `Entity` class is the top level class that all entity types inherit from.  The class's purpose is to define the standard characteristics of each of its subclasses.  Its subclasses include: [Character](https://github.com/2-mod3-Musketeers/RadPG/wiki/Entity-Classes#character), [Enemy](https://github.com/2-mod3-Musketeers/RadPG/wiki/Entity-Classes#enemy), [Item](https://github.com/2-mod3-Musketeers/RadPG/wiki/Entity-Classes#item), [NPC](https://github.com/2-mod3-Musketeers/RadPG/wiki/Entity-Classes#npc), and [Player](https://github.com/2-mod3-Musketeers/RadPG/wiki/Entity-Classes#player).
 
 ### Fields
-- #### `int GO_INC = 3`
+- #### `int GO_INC`
   - Defines the increment that the Entity will move per movement tick.
 - #### `PictureBox Pic`
   - Defines the PictureBox control used to represent the Entity.
@@ -104,11 +104,17 @@ The `Entity` class is the top level class that all entity types inherit from.  T
   - Changes the position of the Entity and Collider to be offscreen while making it invisible.
 - #### `void RestoreEntity()`
   - Changes the Entity Position to be its LastPosition and makes it visible.  Meant to be used after the RemoveEntity() function to put it back into its previous Position.
-- #### `void SetEntityPosition(Position pos)
+- #### `void SetEntityPosition(Position pos)`
   - Sets the current Entity Position to the input Position.
 
 ## Item
 The `Item` class inherits from the [Entity](https://github.com/2-mod3-Musketeers/RadPG/wiki/Entity-Classes#entity) class. The purpose of this class is to create and contain item states and functions.
+
+### Fields
+- #### `int Stat`
+  - Defines the item's strength
+- #### `ItemType Type`
+  - Defines the type of item.  Options include: weapon, armor, or utility.
 
 ## NPC
 The `NPC` class inherits from the [Character](https://github.com/2-mod3-Musketeers/RadPG/wiki/Entity-Classes#character) class. The purpose of this class is to hold the status of any Non-Player Character's (NPC's) in the game.
