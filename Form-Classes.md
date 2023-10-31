@@ -239,7 +239,8 @@ Creates the Settings window. This window currently has options to quit the game 
 
 ### Fields
 
-- #### None
+- #### `mainMenuPlayer`
+  - Variable to access and play the audio while in the Main menu
 
 ### Methods
 
