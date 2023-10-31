@@ -83,6 +83,9 @@ The FrmLevel class creates the exploration window that contains the level.  Its 
 - #### `FrmBattle frmBattle`
   - A reference to the FrmBattle object that is created when the Player collides with an Enemy.
 
+- #### `SoundPlayer gameAudio`
+  - Holds an instance of the SoundPlayer, which is used  to play in-game audio.
+
 ### Methods
 
 - #### `void DisposeLevel()`
