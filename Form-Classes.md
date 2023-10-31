@@ -85,8 +85,8 @@ The FrmLevel class creates the exploration window that contains the level.  Its 
 
 ### Methods
 
-- #### `void ClearWindow()`
-  - Makes every control within the form invisible.
+- #### `void DisposeLevel()`
+  - Remove enemies, terrain, walls, and items from the level.
 
 
 - #### `Collider CreateCollider(PictureBox pic, int padding)`
@@ -95,10 +95,6 @@ The FrmLevel class creates the exploration window that contains the level.  Its 
 
 - #### `Position CreatePosition(PictureBox Pic)`
   - Uses the PictureBox that was given as input to create a Position object containing the PictureBox's x and y coordinates.
-
-
-- #### `void Dispose(bool dispose)`
-  - Remove all controls from the form, freeing up memory.
 
 
 - #### `void ExitButton_Click(object sender, EventArgs e)`
