@@ -157,5 +157,163 @@ The FrmLevel class creates the exploration window that contains the level.  Its 
   - Adjusts the in-game time label whenever the game's Timer triggers the event.
 
 
+## FrmInventory
+
+Creates the Inventory window that displays all items picked up, player stats, health, and has other buttons to use/manipulate items
+
+### Fields
+
+- #### `FrmInventory instance`
+  - A reference to the currently running instance of FrmInventory
+
+- #### `Player player`
+  - A reference to the current player object
+
+- #### `int selected`
+  - Variable that contains what inventory slot the user has selected
+
+- #### `PictureBox Inv1-Inv9, Weapon, Armor, Utility`
+  - Declarations of all of the slots in the inventory
 
 
+### Methods
+
+- #### `void setup(Player player)`
+  - Places all required objects into the correct place with the correct formatting for the inventory form
+
+- #### `void UpdateStats()`
+  - Refreshes the labels containing the player stats when called
+
+- #### `void UpdateHealthBars()`
+  - Updates Health Bar at the top of the inventory screen when called
+
+- #### `void SettingsButton_Click(object sender, EventArgs e)`
+  - Opens the settings menu form when the settings button is clicked on the inventory form
+
+- #### `void FrmInventory_KeyDown(object sender, EventArgs e)`
+  - Detects user keyboard input, allows user to close inventory with 'e' button, or open the settings form with the 'escape` button
+
+- #### `void UnequipButton_Click(object sender, EventArgs e)` 
+  - If the user has selected their armor, weapon, or utility, this button click function will remove it from their equipped slot into their first open backpack, or inventory slot
+
+- #### `void UseButton_Click(object sender, EventArgs e)`
+  - If the user has their utility item selected and presses this button, it will activate the effect of the equipped item
+
+- #### `void EquipButton_Click(object sender, EventArgs e)` 
+  - If the user has an inventory slot selected, and presses this button, it moves the selected item into an available equipment slot, or replaces the item in the correlated spot
+
+- #### `void DropButton_Click(object sender, EventArgs e)`
+  - When the user has any inventory slot selected and presses this button, it drops it on the ground, where if wanted it can be picked back up or disregarded
+
+- #### `void SetInvControls(int width)`
+  - Configures picture boxes for the initial FrmInventory setup() function
+  - Takes PrimaryScreen width as an input
+
+- #### `void RefreshInv()`
+  - Refreshes all the images and labels in the inventory when called
+
+- #### `void Inv[1-9]_Click(object sender, EventArgs e)`
+  - Modifies the "selected" value when a user clicks on an inventory spot
+
+- #### `Weapon, Armor, Utility_Click(object sender, EventArgs e)`
+  - Similar to to Inv[1-9] but for equipped slots
+
+
+## FrmSettings
+
+Creates the Settings window. This window currently has options to quit the game or resume the game. 
+
+### Fields
+
+- #### `Form previousForm`
+  - A reference to the form that FrmSettings was called from, and to return to.
+
+### Methods
+
+- #### `void Setup()`
+  - Sets up all the parts of the form, and places them in the correct place, this only contains buttons.
+
+- #### `void FrmSettings_KeyDown(object sender, EventArgs e)`
+  - Catches user keyboard input to allow exit from the for with the "ESC" button.
+
+- #### `void ExitButton_Click(object sender, EventArgs e)`
+  - Exits the Application (closes all forms)
+
+- #### `void ReturnButton_Click(object sender, EventArgs e)`
+  - Returns to the previous form
+
+
+## FrmMain
+
+### Fields
+
+- #### None
+
+### Methods
+
+- #### `void setup()`
+  - creates all the objects required to make the main menu, places them in the correct place, and formats them correctly
+
+- #### `void ExitButton_Click(object sender, EventArgs e)`
+  - Closes the application when this button is selected
+
+- #### `void SettingsButton_Click(object sender, EventArgs e)`
+  - Opens the settings form when this button is selected
+
+- #### `void StartButton_Click(object sender, EventArgs e)`
+  - Starts the PlayerSelect form when this button is pressed, essentially starts the game.
+
+
+## FrmPlayerSelect
+
+### Fields 
+
+- #### `Player player`
+  - The current user's player object
+
+- #### `TextBox playerNameTextBox`
+  - Declares the Textbox where player's entered name will be placed
+
+- #### `int selected`
+  - The variable that stores user character selection
+
+- #### `PictureBox TankPic`
+  - Declares the Picturebox that will hold the Tank class image
+
+- #### `PictureBox RoguePic`
+  - Declares the Picturebox that will hold the Rogue class image
+
+- #### `PictureBox SwordsmanPic`
+  - Declares the Picturebox that will hold the Swordsman class image
+
+- #### `Form MainMenu`
+  - Passes in the main menu form to be reopened on game loss
+
+- #### `Label InstructionLabel`
+  - The label that tells the user what to do
+
+### Methods
+
+- #### `void setup()`
+  - Creates all the objects required to make the character select menu, places them in the correct place, and formats them correctly
+
+- #### `void FrmPlayerSelect_KeyDown(object sender, KeyEventArgs e)`
+  - Checks user keyboard input, if the key is 'enter' it performs the same function as StartGame_Button()
+
+- #### `void StartGame_Button_Click(object sender, EventArgs e)`
+  - Reads the selected value from clicking an image of a character class and the provided name, then creates the user character and moves on to FrmLevel
+
+- #### `void playerNameTextBox_Click(object sender, EventArgs e)`
+  - Gets user text input to give their character a name
+
+- #### `void TankPic_Click(object sender, EventArgs e)`
+  - Sets the appropriate selected value for the Tank class
+
+- #### `RoguePic_Click(object sender, EventArgs e)`
+  - Sets the appropriate selected value for the Rogue class
+
+- #### `SwordsmanPic_Click(object sender, EventArgs e)`
+  - Sets the appropriate selected value for the Swordsman class
+
+- #### `PictureBox MakePictureBox(Bitmap pic, Point location, Size Size)`
+  - Creates images for each character class that the player object requires
