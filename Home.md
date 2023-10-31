@@ -3,10 +3,12 @@ Welcome to the Really Awfully Designed RPG (RadPG) Wiki!
 Please to choose your topic of interest from the sidebar on the right or from the table of contents below.
 
 # Classes
+
 - ## Entity
   - [Entity](https://github.com/2-mod3-Musketeers/RadPG/wiki/Entity-Classes#entity)
   - [Character](https://github.com/2-mod3-Musketeers/RadPG/wiki/Entity-Classes#character)
   - [Item](https://github.com/2-mod3-Musketeers/RadPG/wiki/Entity-Classes#item)
+
 - ## Form
   - [FrmBattle](https://github.com/2-mod3-Musketeers/RadPG/wiki/Form-Classes#frmbattle)
   - [FrmLevel](https://github.com/2-mod3-Musketeers/RadPG/wiki/Form-Classes#frmlevel)
@@ -14,6 +16,7 @@ Please to choose your topic of interest from the sidebar on the right or from th
   - [FrmSettings](https://github.com/2-mod3-Musketeers/RadPG/wiki/Form-Classes#frmsettings)
   - [FrmMain](https://github.com/2-mod3-Musketeers/RadPG/wiki/Form-Classes#frmmain)
   - [FrmPlayerSelect](https://github.com/2-mod3-Musketeers/RadPG/wiki/Form-Classes#frmplayerselect)
+
 - ## Supplemental
   - [Archetype](https://github.com/2-mod3-Musketeers/RadPG/wiki/Entity-Classes#archetype)
   - [Collider](https://github.com/2-mod3-Musketeers/RadPG/wiki/Supplemental-Classes#collider)
