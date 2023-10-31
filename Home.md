@@ -13,6 +13,7 @@ Please to choose your topic of interest from the sidebar on the right or from th
   - [FrmInventory](https://github.com/2-mod3-Musketeers/RadPG/wiki/Form-Classes#frminventory)
   - [FrmSettings](https://github.com/2-mod3-Musketeers/RadPG/wiki/Form-Classes#frmsettings)
   - [FrmMain](https://github.com/2-mod3-Musketeers/RadPG/wiki/Form-Classes#frmmain)
+  - [FrmPlayerSelect](https://github.com/2-mod3-Musketeers/RadPG/wiki/Form-Classes#frmplayerselect)
 - ## Supplemental
   - [Archetype](https://github.com/2-mod3-Musketeers/RadPG/wiki/Entity-Classes#archetype)
   - [Collider](https://github.com/2-mod3-Musketeers/RadPG/wiki/Supplemental-Classes#collider)
