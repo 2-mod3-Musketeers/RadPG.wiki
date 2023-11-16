@@ -7,6 +7,9 @@ Please to choose your topic of interest from the sidebar on the right or from th
 - ## Entity
   - [Entity](https://github.com/2-mod3-Musketeers/RadPG/wiki/Entity-Classes#entity)
   - [Character](https://github.com/2-mod3-Musketeers/RadPG/wiki/Entity-Classes#character)
+  - [Player](https://github.com/2-mod3-Musketeers/RadPG/wiki/Entity-Classes#player)
+  - [NPC](https://github.com/2-mod3-Musketeers/RadPG/wiki/Entity-Classes#npc)
+  - [Enemy]([NPC](https://github.com/2-mod3-Musketeers/RadPG/wiki/Entity-Classes#enemy)
   - [Item](https://github.com/2-mod3-Musketeers/RadPG/wiki/Entity-Classes#item)
 
 - ## Form
