@@ -2,50 +2,71 @@
 The `Entity` class is the top level class that all entity types inherit from.  The class's purpose is to define the standard characteristics of each of its subclasses.  Its subclasses include: [Character](https://github.com/2-mod3-Musketeers/RadPG/wiki/Entity-Classes#character), [Enemy](https://github.com/2-mod3-Musketeers/RadPG/wiki/Entity-Classes#enemy), [Item](https://github.com/2-mod3-Musketeers/RadPG/wiki/Entity-Classes#item), [NPC](https://github.com/2-mod3-Musketeers/RadPG/wiki/Entity-Classes#npc), and [Player](https://github.com/2-mod3-Musketeers/RadPG/wiki/Entity-Classes#player).
 
 ### Fields
-- #### `int GO_INC`
+
+- #### `int SPEED`
   - Defines the increment that the Entity will move per movement tick.
+
 - #### `PictureBox Pic`
   - Defines the PictureBox control used to represent the Entity.
+
 - #### `Position MoveSpeed`
   - Defines the movement speed of the Entity.
+
 - #### `Position LastPosition`
   - Defines the last position the Entity was in prior to moving.  Used to restore the position given certain conditions.
+
 - #### `Collider Collider`
   - Defines the Entity boundary to help register collision events.
+
 - #### `Rectangle Size`
   - Defines the length and width of the entity.  Represented using a Rectangle object.
+
 - #### `Position Position`
   - Defines the current Position of the Entity.
+
 - #### `string Name`
   - Defines the name of the Entity.
+
 - #### `Facing facing`
   - Defines the direction the Entity is facing.
+
 - #### `Facing LastFacing`
   - Defines the direction you were facing before this.
 
 ### Methods
 - #### `void Move()`
   - Changes the Entity Position based on the MoveSpeed field which also accounts for direction.
+
 - #### `void MoveBack()`
   - Sets the current Position of the Entity to its last Position.
+
 - #### `void MoveLeft()`
   - Changes the direction of the MoveSpeed field to go left.
+
 - #### `void MoveRight()`
   - Changes the direction of the MoveSpeed field to go right.
+
 - #### `void MoveUp()`
   - Changes the direction of the MoveSpeed field to go up.
+
 - #### `void MoveDown()`
   - Changes the direction of the MoveSpeed field to go down.
+
 - #### `void ResetMoveSpeed()`
   - Sets the MoveSpeed field to be zero (not moving).
+
 - #### `void HideEntity()`
   - Hides the PictureBox and disables the collider.
+
 - #### `void RestoreEntity()`
   - Shows the PictureBox and enables the collider.
+
 - #### `void SetEntityPosition(Position pos)`
   - Sets the current Entity Position to the input Position.
 
+
 ## Character
+
 The `Character` class is a superclass that inherits from the `Entity` class and has [Player](https://github.com/2-mod3-Musketeers/RadPG/wiki/Entity-Classes#player), [Enemy](https://github.com/2-mod3-Musketeers/RadPG/wiki/Entity-Classes#enemy), and [NPC](https://github.com/2-mod3-Musketeers/RadPG/wiki/Entity-Classes#npc) as children. The purpose of this class is to define the behavior and characteristics of all entities within the game that the player can interact with.
 
 ### Fields
