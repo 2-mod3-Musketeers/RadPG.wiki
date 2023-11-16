@@ -27,8 +27,9 @@ Please to choose your topic of interest from the sidebar on the right or from th
   - [Collider](https://github.com/2-mod3-Musketeers/RadPG/wiki/Supplemental-Classes#collider)
   - [Inventory](https://github.com/2-mod3-Musketeers/RadPG/wiki/Supplemental-Classes#inventory)
   - [Terrain](https://github.com/2-mod3-Musketeers/RadPG/wiki/Supplemental-Classes#terrain)
-  - [Tile](https://github.com/2-mod3-Musketeers/RadPG/wiki/Other-Classes#tile)
-  - [Program](https://github.com/2-mod3-Musketeers/RadPG/wiki/Other-Classes#program)
+  - [Tile](https://github.com/2-mod3-Musketeers/RadPG/wiki/Supplemental-Classes#tile)
+  - [Program](https://github.com/2-mod3-Musketeers/RadPG/wiki/Supplemental-Classes#program)
+  - [Game](https://github.com/2-mod3-Musketeers/RadPG/wiki/Supplemental-Classes#game)
 
 
 # Gameplay
