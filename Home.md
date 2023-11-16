@@ -13,13 +13,14 @@ Please to choose your topic of interest from the sidebar on the right or from th
   - [Item](https://github.com/2-mod3-Musketeers/RadPG/wiki/Entity-Classes#item)
 
 - ## Form
-  - [FrmBattle](https://github.com/2-mod3-Musketeers/RadPG/wiki/Form-Classes#frmbattle)
+  - [FrmBattleScreen](https://github.com/2-mod3-Musketeers/RadPG/wiki/Form-Classes#frmbattlescreen)
   - [FrmLevel](https://github.com/2-mod3-Musketeers/RadPG/wiki/Form-Classes#frmlevel)
   - [FrmInventory](https://github.com/2-mod3-Musketeers/RadPG/wiki/Form-Classes#frminventory)
   - [FrmSettings](https://github.com/2-mod3-Musketeers/RadPG/wiki/Form-Classes#frmsettings)
   - [FrmMain](https://github.com/2-mod3-Musketeers/RadPG/wiki/Form-Classes#frmmain)
   - [FrmPlayerSelect](https://github.com/2-mod3-Musketeers/RadPG/wiki/Form-Classes#frmplayerselect)
   - [FrmFAQ](https://github.com/2-mod3-Musketeers/RadPG/wiki/Form-Classes#FrmFAQ)
+  - [FrmLeaderboard](https://github.com/2-mod3-Musketeers/RadPG/wiki/Form-Classes#frmleaderboard)
 
 - ## Supplemental
   - [Archetype](https://github.com/2-mod3-Musketeers/RadPG/wiki/Entity-Classes#archetype)
