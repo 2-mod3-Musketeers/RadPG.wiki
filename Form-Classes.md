@@ -49,6 +49,8 @@ Creates the battle window.  The battle instance is determined by which enemy the
   - Causes the Player to take damage when the button is clicked.
 
 
+
+
 - #### `void tmrFinalBattle_Tick(object sender, EventArgs e)`
   - Increments the battle timer with each tick of tmrFinalBattle.
 
@@ -59,54 +61,107 @@ The FrmLevel class creates the exploration window that contains the level.  Its 
 
 ### Fields
 
-- #### `Player player`
-  - A Player object used to track player health and damage.
-
-- #### `Enemy enemyPoisonPacket`
-  - An Enemy instance used to track the health and damage of the Poison Packet enemy
-
-- #### `Enemy bossKoolaid`
-  - An Enemy instance used to track the health and damage of the Kool Aid Man boss.
-
-- #### `Enemy enemyCheeto`
-  - An Enemy instance used to track the health and damage of the Cheeto Enemy
-
-- #### `Entity[] walls`
-  - An Entity array used to store all Wall instances.
-
-- #### `Item[] items`
-  - An Item array used to store all Item's in the level.
-
 - #### `DateTime timeBegin`
   - A DateTime object that stores the time that the level started for the purpose of keeping track of how long the game has been played.
 
-- #### `FrmBattle frmBattle`
+- #### `FrmBattleScreen frmBattleScreen`
   - A reference to the FrmBattle object that is created when the Player collides with an Enemy.
+
+- #### `Formm MainMenu`
+  - A reference to the Main Menu form object.
+
+- #### `FrmInventory frmInventory`
+  - A reference to the Inventoy form
 
 - #### `SoundPlayer gameAudio`
   - Holds an instance of the SoundPlayer, which is used  to play in-game audio.
 
+- #### `int AreaNum`
+  - Index of the current area in `Game.Areas`
+
+- #### `int score`
+  - Current score
+
+- #### `bool gameOver`
+  - Tracks whether the game has been ended or not
+
+- #### `NPC NPC_Conversing`
+  - Reference to the NPC a player is currently talking to.
+
+- #### `Direction TravelDirection`
+  - default `Direction.None`. used in Traveling
+
+- #### `Size signSize`
+  - default `new Size(75, 50)`. Sets the size of the TravelSigns
+
+- #### `int height`
+  - Screen height in pixels
+
+- #### `int width`
+  - Screen width in pixels
+
+- #### `bool npcRejecting`
+  - Returns `true` if you invite an NPC to your party and he is currently rejecting your invitation.
+
+- #### `bool fighting`
+  - Returns true if the player is currently in a fight. Used to prevent further battle creations.
+
+
+#### Labels and Buttons
+```C#
+private Label playerHealthMax;
+public Label playerCurrentHealth;
+private Label location;
+public Label speed_label;
+public Label def_label;
+public Label damage_label;
+public Panel conversePanel;
+public Label converseText;
+public Label converseNPCName;
+public PictureBox converseImg;
+public Button JoinParty;
+````
+
 ### Methods
 
-- #### `void DisposeLevel()`
+- #### `void InitializeCurrentArea()`
+  - Draws the Terrain, Items, NPCs, Enemies, and Structures for the current area.
+
+- #### `void AddItemToScreen(Item item)`
+  - Adds the item to the controls and to the `CurrentArea` Items List.
+
+- #### `void DisposeArea()`
   - Remove enemies, terrain, walls, and items from the level.
 
+- #### `void DisposeGame()`
+  - Removes everything and erases `Game.Areas`
 
-- #### `Collider CreateCollider(PictureBox pic, int padding)`
-  - Uses the input PictureBox and padding to create a Collider object at the PictureBox's coordinates.
+- #### `void AreaSelect()`
+  - Calls the appropriate Area function for `this.AreaNum`.
 
-
-- #### `Position CreatePosition(PictureBox Pic)`
-  - Uses the PictureBox that was given as input to create a Position object containing the PictureBox's x and y coordinates.
-
+- #### Areas
+```
+AreaBoss();
+Area8();
+Area7();
+Area6();
+Area5();
+Area4();
+Area3();
+Area2();
+Area1();
+Area0();
+```
 
 - #### `void ExitButton_Click(object sender, EventArgs e)`
   - Closes the level's window, ending the game.
 
 
 - #### `void Fight(Enemy enemy)`
-  - Uses the input Enemy to create the instance of FrmBattle that corresponds to that Enemy.
+  - Uses the input Enemy to create the instance of FrmBattleScreen that corresponds to that Enemy.
 
+- #### `void RemoveEnemy(Enemy enemy)`
+  - Deletes the enemy after a successful fight.
 
 - #### `void FrmLevel_KeyDown(object sender, KeyEventArgs e)`
   - Causes the player to move when a key is pressed.
@@ -124,17 +179,32 @@ The FrmLevel class creates the exploration window that contains the level.  Its 
   - Clears the window and moves the controls involved in the game over screen to the appropriate position and makes them visible.  The controls being moved include: BlackSquare, GameOverText, RestartButton, and ExitButton.
 
 
-- #### `bool HitAChar(Player you, Entity other)`
-  - Checks to see if the player is touching another Character.
+- #### `bool HitEnemy(Player you)`
+  - Checks to see if the player is colliding with an Enemy.
 
+- #### `NPC hitNPC(Player you)`
+  - Checks to see if you are interacting with an NPC and returns it if so.
 
 - #### `int HitAnItem(Player you)`
   - Iterates through the level's available items and to see if the player is touching an item.  If the player is touching an item, it will return that item's array index.  If the player is not touch an item, it will return -1.
 
+- #### `bool HitAStruct(Player c)`
+  - Checks to see if the player is touching a Structure.
 
-- #### `bool HitAWall(Player c)`
-  - Checks to see if the player is touching a wall.
+- #### `int InATile(Player you)`
+  - Calculates what tile you are in in `Game.CurrentArea.Terrain.Tiles`
 
+- #### `Direction InASign(Player you)`
+  - Sets the direction based off of what `TravelSign` the player is colliding with.
+
+- #### `setAdjacency(int area)`
+  - Computes the adjacent areas in a 9x9 grid and places the TravelSigns
+
+- #### `void UpdateHealthBars(Label playerCurrentHealth)`
+  - Updates the health bar with a given health bar label
+
+- #### `void UpdateStatusBar(Label def, Label dmg, Label speed)`
+  - Updates the status bar with the player's stats
 
 - #### `void RestartButton_Click(object sender, EventArgs e)`
   - The RestartButton_Click function is triggered when the restart button is clicked.  It will restart the level by putting all entities back into their initial position with full health.  Additionally, it will make all controls involved in the game over screen invisible.
@@ -147,6 +217,11 @@ The FrmLevel class creates the exploration window that contains the level.  Its 
 - #### `void tmrUpdateInGameTime_Tick(object sender, EventArgs e)`
   - Adjusts the in-game time label whenever the game's Timer triggers the event.
 
+- #### `void JoinParty_Click(object sender, EventArgs e)`
+  - Run when you invite an NPC to join your party. Adds `NPC_Conersing` to the player's party.
+
+- #### `void TravelButton_Click(object sender, EventArgs e)`
+  - Run when Travel Button is clicked. Sets the new AreaNum, sets new player position, disposes the current area, and initializes the next.
 
 ## FrmInventory
 
@@ -309,3 +384,4 @@ Creates the Settings window. This window currently has options to quit the game 
 
 - #### `PictureBox MakePictureBox(Bitmap pic, Point location, Size Size)`
   - Creates images for each character class that the player object requires
+
