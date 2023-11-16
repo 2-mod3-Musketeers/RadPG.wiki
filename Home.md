@@ -23,7 +23,6 @@ Please to choose your topic of interest from the sidebar on the right or from th
   - [Inventory](https://github.com/2-mod3-Musketeers/RadPG/wiki/Supplemental-Classes#inventory)
   - [Terrain](https://github.com/2-mod3-Musketeers/RadPG/wiki/Supplemental-Classes#terrain)
   - [Tile](https://github.com/2-mod3-Musketeers/RadPG/wiki/Other-Classes#tile)
-  - [Wall](https://github.com/2-mod3-Musketeers/RadPG/wiki/Other-Classes#wall)
   - [Program](https://github.com/2-mod3-Musketeers/RadPG/wiki/Other-Classes#program)
 
 
