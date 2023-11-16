@@ -208,6 +208,8 @@ Area0();
 - #### `void GameOver()`
   - Clears the window and moves the controls involved in the game over screen to the appropriate position and makes them visible.  The controls being moved include: BlackSquare, GameOverText, RestartButton, and ExitButton.
 
+- #### `RecordLeaderboardData()`
+  - Takes all the playthrough data such as player name, weapon, armor, utility, class, and score and puts it into the Leaderboard.json file.  This data will then be used by the FrmLeaderboard to build the leaderboard.
 
 - #### `bool HitEnemy(Player you)`
   - Checks to see if the player is colliding with an Enemy.
