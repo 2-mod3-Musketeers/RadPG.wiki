@@ -17,6 +17,15 @@ To calculate the damage a character will give, a simple equation is used: `damag
 
 When dealing damage to a character (either player or non-player), another comparison is made. The total damage from the attack is compared to the target's [defense](https://github.com/2-mod3-Musketeers/RadPG/wiki/Entity-Classes#int-basedefense). If the damage exceeds the defense, then the target will take the damage. If not, then the target will take no damage.
 
+## Party System
+In the game, you can find NPCs and invite them to fight with you. When you do this, the combat changes slightly. 
+
+### Attack Order
+With a party, an attack order is created when the battle starts. This attack order puts all [Characters](https://github.com/2-mod3-Musketeers/RadPG/wiki/Entity-Classes#character) in the battle into a sorted list from the top [speed](https://github.com/2-mod3-Musketeers/RadPG/wiki/Entity-Classes#int-speed-1) to lowest [speed](https://github.com/2-mod3-Musketeers/RadPG/wiki/Entity-Classes#int-speed-1). This then determines the order in which attacks will take place. When the player clicks "Attack" this order is iterated through and all characters attack until it returns to the player's turn.
+
+### Attacking Party Members
+When the player has a party size larger than 0, the enemy will randomly choose an enemy in the party including the player to attack.
+
 # Archetypes
 Archetypes in the game allow for variability of play in not only the player, but in enemies and NPCs too. For a deeper dive into how the archetypes work in the code space, visit the [Archetype](https://github.com/2-mod3-Musketeers/RadPG/wiki/Entity-Classes#archetype) page. For information on how the individual stats affect combat, visit the [combat](https://github.com/2-mod3-Musketeers/RadPG/wiki/Gameplay#combat) page.
 
