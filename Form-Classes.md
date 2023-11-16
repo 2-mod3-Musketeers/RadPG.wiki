@@ -1,58 +1,88 @@
 The form classes handle the creation of the forms and all their controls.  This includes the creation of various entity objects that will be paired with a control to track their states.
 
-## FrmBattle
+## FrmBattleScreen
 
-Creates the battle window.  The battle instance is determined by which enemy the player collides with to start the battle.  Additionally, the class handles the adjustment of player and enemy health throughout the battle which is updated on its health bars.
+Creates the battle window.  The battle instance is determined by which enemy the player collides with to start the battle.  Additionally, the class handles the adjustment of player, party, and enemy health throughout the battle which is updated on its health bars.
 
 ### Fields
 
 - #### `FrmBattle instance`
   - A reference to the current FrmBattle instance which is determined by the Enemy the Player collides with in the exploration window.
 
+
 - #### `Enemy enemy`
   - A reference to the Enemy that the Player collided with to initiate the battle.
 
+
 - #### `Player player`
   - A reference to the Player for the purpose of getting health and damage values.
+
 
 - #### `FrmLevel form`
   - A reference to the exploration form to allow events in the battle window to affect the exploration window.
 
 
+- #### `Form Level Object Declarations`
+  - A number of private object declarations for the form including buttons, labels, and picture boxes which are placed here to allow access to different functions throughout FrmBattleScreen.
+
+
+- #### `String[] BattleLog`
+  - The initialization of a list which contains battle dialogue whose content is updated on player attack.
+
+
+- #### `int width` and `int height`
+  - Variables which contain the width and height of player screen in order to properly display forms
+
+
 ### Methods
 
 - #### `void Setup()`
-  - Sets the correct background color for the enemy, links the attack events to the correct damage functions, and initializes the player and enemy health bars.
+  - Sets all the object that go into the battlescreen form. This also checks party size and adjusts the form around this. 
 
 
-- #### `void SetupForBossBattle()`
-  - A specific version of the setup that only applies when bossKoolaidMan collides with the player to initiate the battle.  It will overlay the window with the picBossBattle PictureBox and play the final_battle sound effect before the battle continues as normal.
-
-
-- #### `FrmBattle GetInstance(FrmLevel level, Enemy enemy)`
-  - Creates the FrmBattle window based on the enemy the player collided with to begin the battle.  It will the return this FrmBattle object. 
+- #### `FrmBattleScreen GetInstance(FrmLevel level, Enemy enemy)`
+  - Creates the FrmBattleScreen window based on the enemy the player collided with to begin the battle.  It will the return this FrmBattle object. 
 
 
 - #### `void UpdateHealthBars()`
   - Modifies the health bars to show current player and enemy health.
 
 
+- #### `void AddLogLabels()`
+  - Function used in setup to add the battle log to the battlescreen form and populate/manage initial battle text.
+
+
+- #### `void GetPartyForm1()`, `void GetPartyForm2()`, and `void GetPartyForm3()`
+  - Functions that are used in setup to properly manage image placement for different party sizes.
+
+
+- #### `void updateLog()`
+  - Updates the text in the battle log on the battlescreen.
+
+
+- #### `void UseButton_Click(object sender, EventArgs e)`
+  - Allows the player to use their equipped item when selected.
+
+
 - #### `void btnAttack_Click(object sender, EventArgs e)`
   - The btnAttack_Click function is triggered when the user clicks the attack button.  It allows the player to do damage to the enemy and vice versa.  
 
 
-- #### `void EnemyDamage(int amount)`
-  - Causes the Enemy to take damage when the button is clicked.
+- #### `void ExitButton_Click`
+  - Exits the fight, can only be used when the player wins the battle.
 
 
-- #### `void PlayerDamage(int amount)`
-  - Causes the Player to take damage when the button is clicked.
+- #### ` void FillAttackOrder` 
+  - Populates the order in which the party and enemy attack based on speed
 
 
+- #### `RotateOrder()` 
+  - Changes the character attacking
 
 
-- #### `void tmrFinalBattle_Tick(object sender, EventArgs e)`
-  - Increments the battle timer with each tick of tmrFinalBattle.
+- #### `void CharacterDamage(int amount)`
+  - Causes the selected target to take damage when the button is clicked.
+
 
 
 ## FrmLevel
