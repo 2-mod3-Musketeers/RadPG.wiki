@@ -23,7 +23,7 @@ Please to choose your topic of interest from the sidebar on the right or from th
   - [FrmLeaderboard](https://github.com/2-mod3-Musketeers/RadPG/wiki/Form-Classes#frmleaderboard)
 
 - ## Supplemental
-  - [Archetype](https://github.com/2-mod3-Musketeers/RadPG/wiki/Entity-Classes#archetype)
+  - [Archetype](https://github.com/2-mod3-Musketeers/RadPG/wiki/Supplemental-Classes#archetype)
   - [Collider](https://github.com/2-mod3-Musketeers/RadPG/wiki/Supplemental-Classes#collider)
   - [Inventory](https://github.com/2-mod3-Musketeers/RadPG/wiki/Supplemental-Classes#inventory)
   - [Terrain](https://github.com/2-mod3-Musketeers/RadPG/wiki/Supplemental-Classes#terrain)
