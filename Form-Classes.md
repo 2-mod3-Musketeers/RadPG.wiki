@@ -444,3 +444,55 @@ Creates the Settings window. This window currently has options to quit the game 
 
 - #### `void QuestionButton_Click(object sender, EventArgs e)`
   - Event handler for the click event of the dynamically created question buttons. The method to handle the button press can be extended to display detailed answers.
+
+## FrmLeaderboard
+The form that handles the creation of the leaderboard.  
+
+### Fields
+- #### `Form MainMenu`
+  - A reference to the main menu to allow it to return.
+- #### `Label PreviousRanking`
+  - Contains a label with the prvious ranking
+- #### `PictureBox PlayerPic`
+  - A PictureBox with the player's picture that will display when a score is clicked.
+- #### `PictureBox BackgroundImg`
+  - A PictureBox with the background image.
+- #### `PictureBox Weapon`
+  - A PictureBox with the player's weapon picture.
+- #### `PictureBox Armor`
+  - A PictureBox with the player's armor picture.
+- #### `PictureBox Utility`
+  - A PictureBox with the player's utility picture.
+- #### `int height`
+  - Contains the screen height.
+- #### `int width`
+  - Contains the screen width.
+- #### `Label[] Rankings`
+  - An array containing all the labels for the rankings.
+- #### `List<String> topPlayers`
+  - The list of the top players names.
+- #### `List<String> topClasses`
+  - The list of the top players classes.
+- #### `List<int> topScores`
+  - The list with the top players scores.
+- #### `List<String> topWeapons`
+  - The list with the top players weapons.
+- #### `List<String> topArmors`
+  - The list with the top players armors.
+- #### `List<String> topUtilities`
+  - The list with the top players utilities.
+
+### Methods
+
+- #### `void Setup()`
+  - Sets up and displays all the ranking labels with data from Leaderboard.json
+- #### `void Ranking_Click(object sender, EventArgs e)`
+  - Displays the info on the playthrough when the label is clicked.
+- #### `void ShowPlaythroughInfo(int ranking)`
+  - Shows playthrough info when a label is clicked.
+- #### `void HidePlaythroughInfo()`
+  - Hides the playthrough info if another label is clicked.
+- #### `void MainMenuButton_Click(object sender, EventArgs e)`
+  - Goes to main menu if the button is clicked.
+- #### `void ClearRankingsButton_Click(object sender, EventArgs e)`
+  - Empties the json file of all leaderboard data if the button is clicked.
