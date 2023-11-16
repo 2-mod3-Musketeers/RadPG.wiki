@@ -19,6 +19,7 @@ Please to choose your topic of interest from the sidebar on the right or from th
   - [FrmSettings](https://github.com/2-mod3-Musketeers/RadPG/wiki/Form-Classes#frmsettings)
   - [FrmMain](https://github.com/2-mod3-Musketeers/RadPG/wiki/Form-Classes#frmmain)
   - [FrmPlayerSelect](https://github.com/2-mod3-Musketeers/RadPG/wiki/Form-Classes#frmplayerselect)
+  - [FrmFAQ](https://github.com/2-mod3-Musketeers/RadPG/wiki/Form-Classes#FrmFAQ)
 
 - ## Supplemental
   - [Archetype](https://github.com/2-mod3-Musketeers/RadPG/wiki/Entity-Classes#archetype)
