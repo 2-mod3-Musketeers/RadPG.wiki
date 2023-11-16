@@ -308,6 +308,9 @@ Creates the Settings window. This window currently has options to quit the game 
 - #### `void ReturnButton_Click(object sender, EventArgs e)`
   - Returns to the previous form
 
+- #### `void FAQButton_Click(object sender, EventArgs e)`
+  - Event handler for the "FAQs" button click. Creates and shows an instance of FrmFAQ, hiding the current form. Closes FrmSettings when FrmFAQ is closed
+
 
 ## FrmMain
 
@@ -385,3 +388,29 @@ Creates the Settings window. This window currently has options to quit the game 
 - #### `PictureBox MakePictureBox(Bitmap pic, Point location, Size Size)`
   - Creates images for each character class that the player object requires
 
+## FrmFAQ
+
+### Fields
+
+- #### `Form previousForm`
+  - A reference to the form that FrmFAQ was called from, and to return to.
+
+### Methods
+
+- #### `void Setup()`
+  - Sets up the appearance and content of the FAQ window, including buttons, labels, and their positions.
+
+- #### `void InitializeButtons()`
+  - Initializes buttons for frequently asked questions and associates them with specific questions.
+
+- #### `void CreateButton(string buttonText, int locationX, int locationY)`
+  - Creates a button with the given text and positions it on the form at the specified coordinates. Associates a click event to handle the button press.
+
+- #### `void backButton_Click(object sender, EventArgs e)`
+  - Event handler for the "Back" button click. Returns to the previous form.
+
+- #### `void homeButton_Click(object sender, EventArgs e)`
+  - Event handler for the "Home" button click. Creates and shows an instance of FrmMain, hiding the current form.
+
+- #### `void QuestionButton_Click(object sender, EventArgs e)`
+  - Event handler for the click event of the dynamically created question buttons. The method to handle the button press can be extended to display detailed answers.
